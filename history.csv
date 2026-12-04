@@ -7529,3 +7529,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-03T20:27:23+00:00,close,AVGO,342.38,0.59,-0.024,neutral,"Macron: Data Center Dependency on Nvidia Is “Very, Very High.” That’s Good News for Nvidia, for Now"
 2026-12-03T20:27:23+00:00,close,MRVL,161.97,5.23,0.16,positive,Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal
 2026-12-03T20:27:23+00:00,close,APLD,16.06,2.33,-0.12,negative,"Applied Digital Has Fallen 73% From Its High. Its President Is Buying Again, This Time for Nearly $1 Million"
+2026-12-04T21:36:57+00:00,open,AAPL,345.87,-0.28,0.067,positive,"Why are consoles, phones so expensive this holiday season?"
+2026-12-04T21:36:57+00:00,open,TSLA,410.65,-3.32,-0.14,negative,"Tesla Has “1.7 Million Paid FSD Customers,” Musk Says. That’s a Problem for Mobileye"
+2026-12-04T21:36:57+00:00,open,NVDA,138.81,-7.81,0.04,neutral,Nvidia board’s conduct exposes hierarchy of privileges
+2026-12-04T21:36:57+00:00,open,URG,0.47,-8.02,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-04T21:36:57+00:00,open,LEU,83.5,-8.2,0.372,positive,Centrus Energy (LEU) Stock Sees Fair Value Cut As Analysts Reset Nuclear Growth Expectations
+2026-12-04T21:36:57+00:00,open,CCJ,66.05,-2.97,0.154,positive,Cameco vs. Denison: Which Uranium Stock Offers Better Opportunity Today?
+2026-12-04T21:36:57+00:00,open,LUNR,10.47,-6.85,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-04T21:36:57+00:00,open,OUST,31.49,-7.68,0.286,positive,Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run
+2026-12-04T21:36:57+00:00,open,MBLY,4.58,-9.13,0.007,neutral,Mobileye faces new competition as cars get smarter
+2026-12-04T21:36:57+00:00,open,SYM,39.3,-3.18,0.289,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-04T21:36:57+00:00,open,INTU,276.65,1.52,0.201,positive,Intuit Expands AI-Powered TurboTax: Can It Accelerate Growth?
+2026-12-04T21:36:57+00:00,open,CBRS,105.36,-17.71,0.0,neutral,Nvidia stock drops amid renewed AI trade jitters
+2026-12-04T21:36:57+00:00,open,SPCX,132.01,-4.85,-0.059,negative,"Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’"
+2026-12-04T21:36:57+00:00,open,IONQ,30.99,-10.54,0.038,neutral,"IonQ, Inc. (IONQ) is Attracting Investor Attention: Here is What You Should Know"
+2026-12-04T21:36:57+00:00,open,SERV,2.45,-1.21,0.026,neutral,Serve Robotics Expands Operations to Chicago’s South Side
+2026-12-04T21:36:57+00:00,open,UMAC,11.57,-16.52,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-04T21:36:57+00:00,open,SNOW,293.19,3.38,0.191,positive,Snowflake CEO: “The Agentic Enterprise Is Here.” Its Consumption Model Wins Where Salesforce’s Seats Don’t
+2026-12-04T21:36:57+00:00,open,NOW,84.46,-3.75,0.173,positive,What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?
+2026-12-04T21:36:57+00:00,open,ARKO,3.55,1.43,-0.059,negative,ARKO Corp. Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance
+2026-12-04T21:36:57+00:00,open,ISRG,421.63,0.63,0.157,positive,"COO Q4 Earnings & Revenues Surpass Estimates, Stock Gains"
+2026-12-04T21:36:57+00:00,open,TMUS,168.17,-0.33,0.187,positive,T-Mobile Investing More Than $1 Million to Bring the Joy of Connection to Communities Nationwide This Holiday Season
+2026-12-04T21:36:57+00:00,open,UBER,64.56,-1.19,-0.132,negative,Uber Stock Is Down 20% in 2026 Despite 20% Bookings Growth. Is the Robotaxi Fear Overdone?
+2026-12-04T21:36:57+00:00,open,PLTR,177.92,-2.12,0.038,neutral,Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-04T21:36:57+00:00,open,AMR,139.19,-6.88,0.013,neutral,Alpha Metallurgical Resources Inc (AMR) (Q3 2026) Earnings Call Highlights: EBITDA Growth and ...
+2026-12-04T21:36:57+00:00,open,LAC,1.21,-8.33,0.102,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-04T21:36:57+00:00,open,MP,39.66,-5.16,-0.117,negative,Market Chatter: Pentagon to Waive Ban on Use of Chinese Critical Minerals for Defense Contractors
+2026-12-04T21:36:57+00:00,open,UEC,6.08,-5.59,0.433,positive,Is Uranium Energy (UEC) Priced Too Richly On Book Value?
+2026-12-04T21:36:57+00:00,open,OKLO,19.76,-13.03,-0.034,neutral,Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?
+2026-12-04T21:36:57+00:00,open,UUUU,5.88,-7.4,0.327,positive,"Update: Energy Fuels Produces, Validates Rare Earth Materials in Utah, for Japan Client"
+2026-12-04T21:36:57+00:00,open,RTX,206.26,0.37,0.051,positive,RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk
+2026-12-04T21:36:57+00:00,open,AMZN,254.52,-1.65,0.235,positive,Amazon bets on trust to get businesses using AI agents
+2026-12-04T21:36:57+00:00,open,AMD,451.14,-8.01,-0.171,negative,Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet
+2026-12-04T21:36:57+00:00,open,META,625.7,-0.29,-0.079,negative,"The US lost 6,000 jobs in November: The Fed will hike anyway"
+2026-12-04T21:36:57+00:00,open,AVGO,317.18,-7.82,-0.034,neutral,Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread
+2026-12-04T21:36:57+00:00,open,MRVL,151.91,-5.91,-0.011,neutral,"Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June"
+2026-12-04T21:36:57+00:00,open,APLD,14.49,-10.39,-0.044,neutral,Trump Wants “the Lowest Interest Rate in the World.” A Fed Hike Next Week Is a Problem for Oracle
