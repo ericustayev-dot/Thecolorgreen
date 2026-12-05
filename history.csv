@@ -7565,3 +7565,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-04T21:36:57+00:00,open,AVGO,317.18,-7.82,-0.034,neutral,Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread
 2026-12-04T21:36:57+00:00,open,MRVL,151.91,-5.91,-0.011,neutral,"Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June"
 2026-12-04T21:36:57+00:00,open,APLD,14.49,-10.39,-0.044,neutral,Trump Wants “the Lowest Interest Rate in the World.” A Fed Hike Next Week Is a Problem for Oracle
+2026-12-05T02:19:19+00:00,close,AAPL,nan,nan,-0.108,negative,"Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First"
+2026-12-05T02:19:19+00:00,close,TSLA,nan,nan,0.115,positive,Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’
+2026-12-05T02:19:19+00:00,close,NVDA,nan,nan,0.148,positive,"Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing"
+2026-12-05T02:19:19+00:00,close,URG,nan,nan,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-05T02:19:19+00:00,close,LEU,nan,nan,0.372,positive,Centrus Energy (LEU) Stock Sees Fair Value Cut As Analysts Reset Nuclear Growth Expectations
+2026-12-05T02:19:19+00:00,close,CCJ,nan,nan,0.154,positive,Cameco vs. Denison: Which Uranium Stock Offers Better Opportunity Today?
+2026-12-05T02:19:19+00:00,close,LUNR,nan,nan,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-05T02:19:19+00:00,close,OUST,nan,nan,0.286,positive,Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run
+2026-12-05T02:19:19+00:00,close,MBLY,nan,nan,0.007,neutral,Mobileye faces new competition as cars get smarter
+2026-12-05T02:19:19+00:00,close,SYM,nan,nan,0.289,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-05T02:19:19+00:00,close,INTU,nan,nan,0.201,positive,Intuit Expands AI-Powered TurboTax: Can It Accelerate Growth?
+2026-12-05T02:19:19+00:00,close,CBRS,nan,nan,-0.018,neutral,Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”
+2026-12-05T02:19:19+00:00,close,SPCX,nan,nan,0.045,neutral,Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search
+2026-12-05T02:19:19+00:00,close,IONQ,nan,nan,0.038,neutral,"IonQ, Inc. (IONQ) is Attracting Investor Attention: Here is What You Should Know"
+2026-12-05T02:19:19+00:00,close,SERV,nan,nan,0.026,neutral,Serve Robotics Expands Operations to Chicago’s South Side
+2026-12-05T02:19:19+00:00,close,UMAC,nan,nan,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-05T02:19:19+00:00,close,SNOW,nan,nan,0.191,positive,Snowflake CEO: “The Agentic Enterprise Is Here.” Its Consumption Model Wins Where Salesforce’s Seats Don’t
+2026-12-05T02:19:19+00:00,close,NOW,nan,nan,0.173,positive,What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?
+2026-12-05T02:19:19+00:00,close,ARKO,nan,nan,-0.059,negative,ARKO Corp. Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance
+2026-12-05T02:19:19+00:00,close,ISRG,nan,nan,0.157,positive,"COO Q4 Earnings & Revenues Surpass Estimates, Stock Gains"
+2026-12-05T02:19:19+00:00,close,TMUS,nan,nan,0.187,positive,T-Mobile Investing More Than $1 Million to Bring the Joy of Connection to Communities Nationwide This Holiday Season
+2026-12-05T02:19:19+00:00,close,UBER,nan,nan,-0.132,negative,Uber Stock Is Down 20% in 2026 Despite 20% Bookings Growth. Is the Robotaxi Fear Overdone?
+2026-12-05T02:19:19+00:00,close,PLTR,nan,nan,0.038,neutral,Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-05T02:19:19+00:00,close,AMR,nan,nan,0.013,neutral,Alpha Metallurgical Resources Inc (AMR) (Q3 2026) Earnings Call Highlights: EBITDA Growth and ...
+2026-12-05T02:19:19+00:00,close,LAC,nan,nan,0.102,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-05T02:19:19+00:00,close,MP,nan,nan,-0.117,negative,Market Chatter: Pentagon to Waive Ban on Use of Chinese Critical Minerals for Defense Contractors
+2026-12-05T02:19:19+00:00,close,UEC,nan,nan,0.433,positive,Is Uranium Energy (UEC) Priced Too Richly On Book Value?
+2026-12-05T02:19:19+00:00,close,OKLO,nan,nan,-0.003,neutral,OKLO Tops Shorted Utility Stocks: Is Cash Burn a Concern?
+2026-12-05T02:19:19+00:00,close,UUUU,nan,nan,0.327,positive,"Update: Energy Fuels Produces, Validates Rare Earth Materials in Utah, for Japan Client"
+2026-12-05T02:19:19+00:00,close,RTX,nan,nan,0.051,positive,RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk
+2026-12-05T02:19:19+00:00,close,AMZN,nan,nan,-0.017,neutral,Amazon bets on trust to get businesses using AI agents
+2026-12-05T02:19:19+00:00,close,AMD,nan,nan,-0.258,negative,OpenAI's miss exposes the AI trade's concentration problem
+2026-12-05T02:19:19+00:00,close,META,nan,nan,0.065,positive,Videowise Partners with Meta to Help Brands Run Live Shopping Streams as Ads
+2026-12-05T02:19:19+00:00,close,AVGO,nan,nan,-0.034,neutral,Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread
+2026-12-05T02:19:19+00:00,close,MRVL,nan,nan,-0.011,neutral,"Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June"
+2026-12-05T02:19:19+00:00,close,APLD,nan,nan,-0.044,neutral,Trump Wants “the Lowest Interest Rate in the World.” A Fed Hike Next Week Is a Problem for Oracle
