@@ -7601,3 +7601,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-05T02:19:19+00:00,close,AVGO,nan,nan,-0.034,neutral,Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread
 2026-12-05T02:19:19+00:00,close,MRVL,nan,nan,-0.011,neutral,"Marvell Turned $1,000 Into $11,516 in 10 Years, Even After Falling 49% Since June"
 2026-12-05T02:19:19+00:00,close,APLD,nan,nan,-0.044,neutral,Trump Wants “the Lowest Interest Rate in the World.” A Fed Hike Next Week Is a Problem for Oracle
+2026-12-08T06:41:13+00:00,close,AAPL,349.46,1.04,0.233,positive,Remembering Warren Buffett: 2 of the Oracle of Omaha’s Greatest Stock Picks
+2026-12-08T06:41:13+00:00,close,TSLA,368.12,-10.36,-0.114,negative,"Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+2026-12-08T06:41:13+00:00,close,NVDA,130.87,-5.72,-0.204,negative,"Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+2026-12-08T06:41:13+00:00,close,URG,0.42,-10.64,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-08T06:41:13+00:00,close,LEU,74.59,-10.67,0.164,positive,Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher
+2026-12-08T06:41:13+00:00,close,CCJ,65.03,-1.54,0.01,neutral,Cameco And 2 Other Top Canadian Growth Stocks
+2026-12-08T06:41:13+00:00,close,LUNR,9.87,-5.73,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-08T06:41:13+00:00,close,OUST,29.64,-5.87,0.286,positive,Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run
+2026-12-08T06:41:13+00:00,close,MBLY,4.23,-7.64,0.007,neutral,Mobileye faces new competition as cars get smarter
+2026-12-08T06:41:13+00:00,close,SYM,36.95,-5.98,0.289,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-08T06:41:13+00:00,close,INTU,273.77,-1.04,0.269,positive,Intuit Expands AI-Powered TurboTax: Can It Accelerate Growth?
+2026-12-08T06:41:13+00:00,close,CBRS,98.28,-6.72,0.0,neutral,Why Cerebras is partnering with Nvidia
+2026-12-08T06:41:13+00:00,close,SPCX,128.2,-2.89,-0.003,neutral,Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal
+2026-12-08T06:41:13+00:00,close,IONQ,31.21,0.71,0.124,positive,"IonQ and Notch Compute Sign a Multi-Year, Multi-Product Agreement to Bring Quantum Computing, Networking, and Sensing to Utah"
+2026-12-08T06:41:13+00:00,close,SERV,2.29,-6.53,0.026,neutral,Serve Robotics Expands Operations to Chicago’s South Side
+2026-12-08T06:41:13+00:00,close,UMAC,10.64,-8.04,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-08T06:41:13+00:00,close,SNOW,282.53,-3.64,0.174,positive,Snowflake Look Attractive to Cash-Secured Put Sellers After Its Strong Results
+2026-12-08T06:41:13+00:00,close,NOW,83.49,-1.15,0.233,positive,What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?
+2026-12-08T06:41:13+00:00,close,ARKO,3.5,-1.41,-0.059,negative,ARKO Corp. Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance
+2026-12-08T06:41:13+00:00,close,ISRG,419.33,-0.55,0.218,positive,Beta Bionics Wins FDA Clearance for Next-Generation Insulin Algorithm
+2026-12-08T06:41:13+00:00,close,TMUS,168.87,0.42,-0.086,negative,Goldman cuts Deutsche Telekom on Starlink threat to T-Mobile cash flow
+2026-12-08T06:41:13+00:00,close,UBER,63.86,-1.08,0.249,positive,UBER or GRAB: Which Ride-Hailing Stock Is the Stronger Play Now?
+2026-12-08T06:41:13+00:00,close,PLTR,177.56,-0.2,0.112,positive,Cybersecurity vs quantum computing: which sector offers better value
+2026-12-08T06:41:13+00:00,close,AMR,133.48,-4.1,0.013,neutral,Alpha Metallurgical Resources Inc (AMR) (Q3 2026) Earnings Call Highlights: EBITDA Growth and ...
+2026-12-08T06:41:13+00:00,close,LAC,1.19,-1.65,0.174,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-08T06:41:13+00:00,close,MP,37.52,-5.4,-0.041,neutral,Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials
+2026-12-08T06:41:13+00:00,close,UEC,5.91,-2.8,0.433,positive,Is Uranium Energy (UEC) Priced Too Richly On Book Value?
+2026-12-08T06:41:13+00:00,close,OKLO,18.52,-6.28,-0.1,negative,Oklo Inc. (OKLO) Take a Nasty Hit as Traders Retreat
+2026-12-08T06:41:13+00:00,close,UUUU,5.62,-4.42,0.387,positive,Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?
+2026-12-08T06:41:13+00:00,close,RTX,203.16,-1.5,0.051,positive,RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk
+2026-12-08T06:41:13+00:00,close,AMZN,255.26,0.29,0.073,positive,Amazon favored to build UK’s biggest data center in Teesside- ITV
+2026-12-08T06:41:13+00:00,close,AMD,428.69,-4.98,-0.129,negative,AMD Stocks Fall 6.01% as Overbought Warning Meets AI Spending Doubts
+2026-12-08T06:41:13+00:00,close,META,650.6,3.98,-0.401,negative,Silent Push Joins Disruption Week Bangkok to Disrupt Myanmar Scam Centers
+2026-12-08T06:41:13+00:00,close,AVGO,310.22,-2.19,-0.039,neutral,AMD Stocks Fall 6.01% as Overbought Warning Meets AI Spending Doubts
+2026-12-08T06:41:13+00:00,close,MRVL,146.71,-3.42,0.16,positive,Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
+2026-12-08T06:41:13+00:00,close,APLD,13.18,-9.04,0.104,positive,Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030
