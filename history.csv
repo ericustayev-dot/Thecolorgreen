@@ -7637,3 +7637,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-08T06:41:13+00:00,close,AVGO,310.22,-2.19,-0.039,neutral,AMD Stocks Fall 6.01% as Overbought Warning Meets AI Spending Doubts
 2026-12-08T06:41:13+00:00,close,MRVL,146.71,-3.42,0.16,positive,Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
 2026-12-08T06:41:13+00:00,close,APLD,13.18,-9.04,0.104,positive,Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030
+2026-12-09T00:17:38+00:00,open,AAPL,354.05,1.31,0.144,positive,Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season
+2026-12-09T00:17:38+00:00,open,TSLA,364.7,-0.93,-0.128,negative,"Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees"
+2026-12-09T00:17:38+00:00,open,NVDA,129.86,-0.77,-0.33,negative,"'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance"
+2026-12-09T00:17:38+00:00,open,URG,0.4,-4.17,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-09T00:17:38+00:00,open,LEU,76.99,3.22,0.164,positive,Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher
+2026-12-09T00:17:38+00:00,open,CCJ,65.38,0.54,0.01,neutral,Cameco And 2 Other Top Canadian Growth Stocks
+2026-12-09T00:17:38+00:00,open,LUNR,9.99,1.22,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-09T00:17:38+00:00,open,OUST,28.94,-2.36,0.19,positive,Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run
+2026-12-09T00:17:38+00:00,open,MBLY,4.25,0.47,0.007,neutral,Mobileye faces new competition as cars get smarter
+2026-12-09T00:17:38+00:00,open,SYM,36.55,-1.08,0.289,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-09T00:17:38+00:00,open,INTU,283.0,3.37,0.24,positive,Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses
+2026-12-09T00:17:38+00:00,open,CBRS,96.19,-2.13,0.0,neutral,‘Shouldn’t be allowed to talk in public’: Cerebras CEO won’t turn on Jensen Huang—unlike AI doomers turning towns against data centers
+2026-12-09T00:17:38+00:00,open,SPCX,135.12,5.4,-0.061,negative,"SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died"
+2026-12-09T00:17:38+00:00,open,IONQ,31.05,-0.51,0.099,positive,"IonQ and Notch Compute Sign a Multi-Year, Multi-Product Agreement to Bring Quantum Computing, Networking, and Sensing to Utah"
+2026-12-09T00:17:38+00:00,open,SERV,2.33,1.53,0.026,neutral,Serve Robotics Expands Operations to Chicago’s South Side
+2026-12-09T00:17:38+00:00,open,UMAC,10.57,-0.66,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-09T00:17:38+00:00,open,SNOW,298.28,5.57,-0.009,neutral,Snowflake Stock (SNOW) Could Prove the AI Skeptics Wrong Again
+2026-12-09T00:17:38+00:00,open,NOW,86.17,3.21,0.45,positive,RapDev Named to Inc.'s 2026 Best in Business List for Best Growth Strategy
+2026-12-09T00:17:38+00:00,open,ARKO,3.42,-2.29,-0.059,negative,ARKO Corp. Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance
+2026-12-09T00:17:38+00:00,open,ISRG,423.17,0.92,-0.006,neutral,ISRG's dV5 Adoption Accelerates: Can It Sustain Revenue Growth?
+2026-12-09T00:17:38+00:00,open,TMUS,165.34,-2.09,-0.136,negative,Goldman Downgrades Deutsche Telekom Over Starlink’s Threat to T-Mobile. Verizon and AT&T Face It Too
+2026-12-09T00:17:38+00:00,open,UBER,62.38,-2.32,-0.025,neutral,Uber backs Brazil’s newest unicorn Mottu in $125M deal
+2026-12-09T00:17:38+00:00,open,PLTR,184.42,3.86,0.109,positive,Dynamic Data Infrastructure Positions Palantir Technologies (PLTR) as Core Enterprise AI Backbone
+2026-12-09T00:17:38+00:00,open,AMR,131.57,-1.43,-0.121,negative,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-09T00:17:38+00:00,open,LAC,1.16,-2.52,0.174,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-09T00:17:38+00:00,open,MP,36.45,-2.85,-0.041,neutral,Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials
+2026-12-09T00:17:38+00:00,open,UEC,6.03,2.03,0.382,positive,Is Uranium Energy (UEC) Priced Too Richly On Book Value?
+2026-12-09T00:17:38+00:00,open,OKLO,19.08,3.02,-0.025,neutral,Oklo's Zeno Power Deals Open New Growth Avenue in Space Energy
+2026-12-09T00:17:38+00:00,open,UUUU,5.63,0.18,0.387,positive,Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?
+2026-12-09T00:17:38+00:00,open,RTX,203.59,0.21,0.063,positive,RTX (RTX) Stock Sinks As Market Gains: Here's Why
+2026-12-09T00:17:38+00:00,open,AMZN,259.43,1.63,0.079,positive,"Amazon.com (AMZN), What Is Behind The Fresh Attention?"
+2026-12-09T00:17:38+00:00,open,AMD,418.96,-2.27,0.145,positive,AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth
+2026-12-09T00:17:38+00:00,open,META,660.62,1.54,-0.069,negative,Meta's California teen lawsuit leaves one costly rule standing
+2026-12-09T00:17:38+00:00,open,AVGO,312.04,0.59,-0.055,negative,Broadcom Price Target Cut to $425 From $545 Amid AI Funding Concerns
+2026-12-09T00:17:38+00:00,open,MRVL,146.79,0.05,0.174,positive,Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure
+2026-12-09T00:17:38+00:00,open,APLD,12.92,-1.97,0.102,positive,Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030
