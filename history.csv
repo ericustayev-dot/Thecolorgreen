@@ -7745,3 +7745,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-10T04:30:37+00:00,open,AVGO,316.37,1.39,0.031,neutral,"Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses"
 2026-12-10T04:30:37+00:00,open,MRVL,153.88,4.83,0.076,positive,"Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies"
 2026-12-10T04:30:37+00:00,open,APLD,13.05,1.01,0.072,positive,"Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?"
+2026-12-10T08:44:37+00:00,close,AAPL,352.27,-0.5,0.33,positive,Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?
+2026-12-10T08:44:37+00:00,close,TSLA,349.02,-4.3,0.177,positive,Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar
+2026-12-10T08:44:37+00:00,close,NVDA,132.82,2.28,0.108,positive,Asian stocks lifted by Fed rate optimism after latest hike
+2026-12-10T08:44:37+00:00,close,URG,0.4,0.0,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-10T08:44:37+00:00,close,LEU,80.04,3.96,0.164,positive,CCTE Appoints Former U.S. Deputy Secretary of Energy and Former U.S. Ambassador to Advisory Board
+2026-12-10T08:44:37+00:00,close,CCJ,65.91,0.81,0.186,positive,Cameco And 2 Other Top Canadian Growth Stocks
+2026-12-10T08:44:37+00:00,close,LUNR,10.25,2.6,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-10T08:44:37+00:00,close,OUST,29.71,2.66,0.19,positive,Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run
+2026-12-10T08:44:37+00:00,close,MBLY,4.35,2.35,0.088,positive,Mobileye faces new competition as cars get smarter
+2026-12-10T08:44:37+00:00,close,SYM,35.59,-2.63,0.289,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-10T08:44:37+00:00,close,INTU,284.44,0.51,0.172,positive,Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses
+2026-12-10T08:44:37+00:00,close,CBRS,106.02,10.22,0.04,neutral,OpenAI Reportedly Makes Its Chips Its Top Investment Priority for 2027 and Plans to Sell Them. Broadcom Reports December 9
+2026-12-10T08:44:37+00:00,close,SPCX,137.98,2.11,0.172,positive,Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction
+2026-12-10T08:44:37+00:00,close,IONQ,32.17,3.61,0.0,neutral,What IonQ (IONQ)ʼs Utah Quantum Hub Means For Shareholders
+2026-12-10T08:44:37+00:00,close,SERV,2.16,-6.88,0.005,neutral,Can Serve Robotics' Chicago Expansion Broaden Its Delivery Reach?
+2026-12-10T08:44:37+00:00,close,UMAC,11.28,6.72,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-10T08:44:37+00:00,close,SNOW,292.24,-2.02,0.167,positive,Is Snowflake (SNOW) Fully Valued Following Its CFO Change And Third Quarter Results?
+2026-12-10T08:44:37+00:00,close,NOW,83.98,-2.54,0.526,positive,RapDev Named to Inc.'s 2026 Best in Business List for Best Growth Strategy
+2026-12-10T08:44:37+00:00,close,ARKO,3.39,-0.88,-0.059,negative,ARKO Corp. Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance
+2026-12-10T08:44:37+00:00,close,ISRG,412.63,-2.49,-0.086,negative,"Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know"
+2026-12-10T08:44:37+00:00,close,TMUS,163.15,-1.32,0.01,neutral,T-Mobile offers customers new freebie despite plans to cut back
+2026-12-10T08:44:37+00:00,close,UBER,61.57,-1.3,0.041,neutral,"Rivian Advances Autonomy+ with Point to Point, Reveals Driverless Rideshare Vehicle, Enhanced Rivian Intelligence and Expanded Hardware Capabilities at 2026 Autonomy & AI Day"
+2026-12-10T08:44:37+00:00,close,PLTR,188.41,2.16,0.105,positive,Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes
+2026-12-10T08:44:37+00:00,close,AMR,136.99,4.12,-0.042,neutral,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-10T08:44:37+00:00,close,LAC,1.2,3.45,0.174,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-10T08:44:37+00:00,close,MP,38.73,6.26,0.112,positive,Can MP Materials' Magnetics Push Drive Its Next Growth Phase?
+2026-12-10T08:44:37+00:00,close,UEC,6.0,-0.5,0.382,positive,Is Uranium Energy (UEC) Priced Too Richly On Book Value?
+2026-12-10T08:44:37+00:00,close,OKLO,19.7,3.25,-0.025,neutral,Oklo's Zeno Power Deals Open New Growth Avenue in Space Energy
+2026-12-10T08:44:37+00:00,close,UUUU,5.67,0.71,0.387,positive,Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?
+2026-12-10T08:44:37+00:00,close,RTX,205.62,1.0,0.127,positive,RTX (RTX) Stock Sinks As Market Gains: Here's Why
+2026-12-10T08:44:37+00:00,close,AMZN,257.55,-0.72,0.18,positive,"$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324"
+2026-12-10T08:44:37+00:00,close,AMD,437.85,4.51,0.237,positive,Advanced Micro Devices Sees 80% Revenue Growth in 2027 Despite Tight Chip Supplies
+2026-12-10T08:44:37+00:00,close,META,651.17,-1.43,0.144,positive,"The Market Still Doesn’t Give Meta Credit for Muse, Says Morgan Stanley. Bank of America Estimates 5.85 Million Daily Users"
+2026-12-10T08:44:37+00:00,close,AVGO,316.37,1.39,0.09,positive,"SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings"
+2026-12-10T08:44:37+00:00,close,MRVL,153.88,4.83,0.076,positive,"Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies"
+2026-12-10T08:44:37+00:00,close,APLD,13.05,1.01,0.018,neutral,"Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?"
