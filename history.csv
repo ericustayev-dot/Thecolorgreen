@@ -7781,3 +7781,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-10T08:44:37+00:00,close,AVGO,316.37,1.39,0.09,positive,"SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings"
 2026-12-10T08:44:37+00:00,close,MRVL,153.88,4.83,0.076,positive,"Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies"
 2026-12-10T08:44:37+00:00,close,APLD,13.05,1.01,0.018,neutral,"Applied Digital Just Dropped 16% in a Week on AI Spending Fears. Is It Time to Sell, or Load Up?"
+2026-12-11T06:46:34+00:00,open,AAPL,341.43,-3.08,-0.056,negative,"Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses"
+2026-12-11T06:46:34+00:00,open,TSLA,347.87,-0.33,-0.054,negative,"Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’"
+2026-12-11T06:46:34+00:00,open,NVDA,125.57,-5.46,-0.032,neutral,"Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?"
+2026-12-11T06:46:34+00:00,open,URG,0.38,-5.0,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-11T06:46:34+00:00,open,LEU,74.25,-7.23,0.164,positive,CCTE Appoints Former U.S. Deputy Secretary of Energy and Former U.S. Ambassador to Advisory Board
+2026-12-11T06:46:34+00:00,open,CCJ,62.6,-5.02,0.034,neutral,"Boreal Gold Announces the Acquisition of Cameco's 15% Net-Profits Interest on the Mike 6 Claim (CB 12257) East of Flin Flon, Manitoba"
+2026-12-11T06:46:34+00:00,open,LUNR,9.87,-3.71,0.071,positive,Intuitive Machines (LUNR) Rockets to the Moon After a Brutal Sell-Off
+2026-12-11T06:46:34+00:00,open,OUST,27.68,-6.83,0.227,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-11T06:46:34+00:00,open,MBLY,4.29,-1.38,0.128,positive,Mobileye faces new competition as cars get smarter
+2026-12-11T06:46:34+00:00,open,SYM,31.97,-10.17,0.329,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-11T06:46:34+00:00,open,INTU,279.31,-1.8,0.097,positive,Intuit Brings QuickBooks to Claude: Can AI Accelerate Customer Growth?
+2026-12-11T06:46:34+00:00,open,CBRS,100.69,-5.03,0.04,neutral,OpenAI Reportedly Makes Its Chips Its Top Investment Priority for 2027 and Plans to Sell Them. Broadcom Reports December 9
+2026-12-11T06:46:34+00:00,open,SPCX,139.22,0.9,-0.138,negative,"Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’"
+2026-12-11T06:46:34+00:00,open,IONQ,30.02,-6.68,-0.007,neutral,Could IonQ Actually Climb 55%? Or Is Canaccord Totally Wrong?
+2026-12-11T06:46:34+00:00,open,SERV,1.97,-9.01,0.005,neutral,Can Serve Robotics' Chicago Expansion Broaden Its Delivery Reach?
+2026-12-11T06:46:34+00:00,open,UMAC,11.11,-1.51,0.205,positive,5 Best Drone Stocks to Buy According to Wall Street Analysts
+2026-12-11T06:46:34+00:00,open,SNOW,279.39,-4.4,0.0,neutral,"Snowflake’s CEO on Snowpark: “It Didn’t Go Well.” Rare Candor, and a Lesson for Its AI Push"
+2026-12-11T06:46:34+00:00,open,NOW,79.95,-4.8,0.471,positive,Why ServiceNow Stock Could Be 1 of the Best Ways to Play AI Agents in 2027
+2026-12-11T06:46:34+00:00,open,ARKO,3.2,-5.6,0.0,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-11T06:46:34+00:00,open,ISRG,395.64,-4.12,-0.086,negative,"Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know"
+2026-12-11T06:46:34+00:00,open,TMUS,161.43,-1.05,-0.023,neutral,"SpaceX CFO Accuses AT&T, Verizon and T-Mobile of Forming ‘Cartel’ to Stop Elon Musk’s Wireless Push With Starlink Mobile: ‘Pretty Freaked Out’"
+2026-12-11T06:46:34+00:00,open,UBER,60.55,-1.66,0.058,positive,Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks
+2026-12-11T06:46:34+00:00,open,PLTR,180.87,-4.0,-0.109,negative,Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US
+2026-12-11T06:46:34+00:00,open,AMR,129.55,-5.43,-0.042,neutral,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-11T06:46:34+00:00,open,LAC,1.15,-4.17,0.174,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-11T06:46:34+00:00,open,MP,36.29,-6.3,0.124,positive,"Buyers Are “Never Putting Humpty Dumpty Back Together” in Rare Earths, Says a MP Materials’ CFO. Good News for Pricing"
+2026-12-11T06:46:34+00:00,open,UEC,5.05,-15.83,0.278,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-11T06:46:34+00:00,open,OKLO,18.4,-6.6,-0.023,neutral,Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55
+2026-12-11T06:46:34+00:00,open,UUUU,5.24,-7.58,0.387,positive,Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?
+2026-12-11T06:46:34+00:00,open,RTX,204.72,-0.44,0.0,neutral,RTX (RTX) Finished A $53 Million Massachusetts Radar Expansion
+2026-12-11T06:46:34+00:00,open,AMZN,249.89,-2.97,0.109,positive,"Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says"
+2026-12-11T06:46:34+00:00,open,AMD,407.45,-6.94,-0.295,negative,AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720
+2026-12-11T06:46:34+00:00,open,META,649.34,-0.28,0.315,positive,Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans
+2026-12-11T06:46:34+00:00,open,AVGO,322.66,1.99,-0.128,negative,Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?
+2026-12-11T06:46:34+00:00,open,MRVL,145.17,-5.66,-0.062,negative,Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing
+2026-12-11T06:46:34+00:00,open,APLD,11.64,-10.8,-0.238,negative,Is Applied Digital (APLD) Undervalued As Its $1.49b Debt Deal Tests Funding Risk?
