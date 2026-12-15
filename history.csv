@@ -7925,3 +7925,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-12T10:27:06+00:00,close,AVGO,350.8,8.72,0.286,positive,Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons
 2026-12-12T10:27:06+00:00,close,MRVL,148.86,2.54,0.046,neutral,Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell’s Deal?
 2026-12-12T10:27:06+00:00,close,APLD,10.66,-8.38,-0.129,negative,Is Applied Digital (APLD) Undervalued As Its $1.49b Debt Deal Tests Funding Risk?
+2026-12-15T10:58:05+00:00,open,AAPL,332.67,-1.77,-0.005,neutral,Apple Delays Controversial Watch AI Listening Features Indefinitely
+2026-12-15T10:58:05+00:00,open,TSLA,362.57,3.84,0.001,neutral,"‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges"
+2026-12-15T10:58:05+00:00,open,NVDA,123.62,-3.07,-0.332,negative,"Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten"
+2026-12-15T10:58:05+00:00,open,URG,0.4,5.26,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-15T10:58:05+00:00,open,LEU,71.54,0.85,0.219,positive,"Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?"
+2026-12-15T10:58:05+00:00,open,CCJ,63.57,0.06,-0.023,neutral,"The Zacks Analyst Blog Highlights NexGen Energy, Cameco and Denison Mines"
+2026-12-15T10:58:05+00:00,open,LUNR,9.07,-3.61,0.087,positive,Havoc Appoints Former Intuitive Machines and Blue Origin Executive Erik Sallee as Chief Financial Officer
+2026-12-15T10:58:05+00:00,open,OUST,25.73,-7.58,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-15T10:58:05+00:00,open,MBLY,4.72,2.39,0.107,positive,Tesla Says FSD Now Runs in “25% of Countries” in Europe. EU-Wide Approval Is the Next Step
+2026-12-15T10:58:05+00:00,open,SYM,30.73,-2.38,0.329,positive,Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?
+2026-12-15T10:58:05+00:00,open,INTU,276.06,-0.52,0.381,positive,"Intuit TurboTax and Chime Bring Trusted, Free Tax Filing Directly Into the Chime App"
+2026-12-15T10:58:05+00:00,open,CBRS,102.03,-3.11,0.098,positive,Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?
+2026-12-15T10:58:05+00:00,open,SPCX,146.95,1.51,0.168,positive,SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal
+2026-12-15T10:58:05+00:00,open,IONQ,28.4,-2.07,-0.013,neutral,"IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce?"
+2026-12-15T10:58:05+00:00,open,SERV,2.08,4.0,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-15T10:58:05+00:00,open,UMAC,10.15,-4.87,0.136,positive,Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory
+2026-12-15T10:58:05+00:00,open,SNOW,278.1,4.94,0.224,positive,Snowflake (SNOW) Is One of AI’s Clearest Software Winners
+2026-12-15T10:58:05+00:00,open,NOW,77.99,3.23,-0.249,negative,ServiceNow (NOW) is One of the Notable Losers This Year Across the Large-Cap Space
+2026-12-15T10:58:05+00:00,open,ARKO,3.36,-1.18,0.0,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-15T10:58:05+00:00,open,ISRG,410.35,1.91,0.032,neutral,"Intuitive Surgical, Inc. (ISRG) is Attracting Investor Attention: Here is What You Should Know"
+2026-12-15T10:58:05+00:00,open,TMUS,157.69,-0.37,0.216,positive,"LG ELECTRONICS, T-MOBILE VALIDATE SOFTWARE-DEFINED SMART TELEMATICS IN WORLD'S FIRST DRIVING TEST"
+2026-12-15T10:58:05+00:00,open,UBER,60.23,-0.23,0.033,neutral,"“100% of Every Dollar” an AV Makes Leaves the City, Says Jason Calacanis. Robotaxi Caps Are Good News for Uber"
+2026-12-15T10:58:05+00:00,open,PLTR,175.89,-2.19,0.055,positive,Palantir Among Early Winners From Congress' Stop-Gap Funding Bill
+2026-12-15T10:58:05+00:00,open,AMR,132.7,1.6,-0.042,neutral,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-15T10:58:05+00:00,open,LAC,1.11,-0.89,0.262,positive,Lithium Americas Corp. (LAC) Upgraded to Strong Buy: Here's What You Should Know
+2026-12-15T10:58:05+00:00,open,MP,34.0,-3.49,-0.065,negative,MP Materials Is the Real Loser if Congress Curbs Trump’s Government Equity Stakes
+2026-12-15T10:58:05+00:00,open,UEC,5.37,4.07,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-15T10:58:05+00:00,open,OKLO,18.41,1.54,-0.111,negative,Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV
+2026-12-15T10:58:05+00:00,open,UUUU,5.46,2.82,0.387,positive,Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?
+2026-12-15T10:58:05+00:00,open,RTX,205.13,-0.44,0.092,positive,NSPA awards COMLOG a €2.42 billion contract for Patriot GEM-T interceptors
+2026-12-15T10:58:05+00:00,open,AMZN,253.28,0.35,-0.009,neutral,Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule
+2026-12-15T10:58:05+00:00,open,AMD,408.5,-2.8,-0.056,negative,Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight
+2026-12-15T10:58:05+00:00,open,META,659.14,-4.03,0.057,positive,"Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need"
+2026-12-15T10:58:05+00:00,open,AVGO,348.12,-0.76,-0.134,negative,IREN Sinks 12% on Broadcom’s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse
+2026-12-15T10:58:05+00:00,open,MRVL,147.51,-0.91,0.191,positive,Why BofA Loves Marvell Technology Stock After a 41% Slide
+2026-12-15T10:58:05+00:00,open,APLD,10.34,-3.05,0.165,positive,"Applied Digital, Core Scientific, Hut 8's Business Model Transition Creating More Value Than Market Ascribes, KeyBanc Says"
