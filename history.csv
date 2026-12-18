@@ -8213,3 +8213,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-17T23:25:14+00:00,close,AVGO,389.05,7.87,-0.189,negative,Could Nvidia be 'dead money' for a while?
 2026-12-17T23:25:14+00:00,close,MRVL,176.68,11.02,0.021,neutral,"Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside"
 2026-12-17T23:25:14+00:00,close,APLD,11.58,5.27,-0.075,negative,Why Is Applied Digital (APLD) Suing Its Former Revenue Chief?
+2026-12-18T18:20:42+00:00,open,AAPL,337.8,2.76,0.127,positive,"System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel"
+2026-12-18T18:20:42+00:00,open,TSLA,389.68,3.63,-0.106,negative,"Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion"
+2026-12-18T18:20:42+00:00,open,NVDA,139.25,1.07,-0.119,negative,Warning for Nvidia Investors: OpenAI’s First Chip Beats Vera Rubin by Up to 17x on Performance per Watt
+2026-12-18T18:20:42+00:00,open,URG,0.44,15.39,0.122,positive,Ur-Energy Inc (URG) Q3 2026 Earnings Call Highlights: Record Sales Growth and Multi-Asset ...
+2026-12-18T18:20:42+00:00,open,LEU,76.87,3.72,0.164,positive,"Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?"
+2026-12-18T18:20:42+00:00,open,CCJ,67.89,0.1,0.176,positive,Trident Extends Gold Mineralization Well Below and Southwest of the Former Cameco Mine Workings at Contact Lake
+2026-12-18T18:20:42+00:00,open,LUNR,10.06,7.36,0.087,positive,Havoc Appoints Former Intuitive Machines and Blue Origin Executive Erik Sallee as Chief Financial Officer
+2026-12-18T18:20:42+00:00,open,OUST,29.09,0.31,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-18T18:20:42+00:00,open,MBLY,4.72,4.31,0.272,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2026-12-18T18:20:42+00:00,open,SYM,34.33,4.92,0.154,positive,"Symbotic (SYM) Shares Jumped, What Is Behind The Fresh Attention?"
+2026-12-18T18:20:42+00:00,open,INTU,276.96,1.07,0.101,positive,Credit Karma launches free federal tax filing — here’s what you need to know
+2026-12-18T18:20:42+00:00,open,CBRS,143.71,1.57,0.186,positive,TXN vs. CBRS: Which Semiconductor Stock Is a Better Buy Now?
+2026-12-18T18:20:42+00:00,open,SPCX,151.19,-0.8,0.11,positive,Musk: “SpaceX and I Will Donate Incremental Shares Every Month.” SpaceX Holders Now Face an Open-Ended Giveaway
+2026-12-18T18:20:42+00:00,open,IONQ,36.04,9.05,0.204,positive,Quantum Computing in 2027: 4 Trends That Could Separate the Winners From the Rest
+2026-12-18T18:20:42+00:00,open,SERV,2.17,0.69,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-18T18:20:42+00:00,open,UMAC,11.36,5.97,0.131,positive,Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory
+2026-12-18T18:20:42+00:00,open,SNOW,296.14,3.89,-0.083,negative,"Jim Cramer Warns AI Will Be “Dead Weight” for Everyone but Cloudflare, Snowflake and Block. Their Margins Should Show It"
+2026-12-18T18:20:42+00:00,open,NOW,78.46,-0.86,0.045,neutral,"Outreach Announces 2026 Nucleo Award Winners, Celebrating Customers Redefining Modern Revenue Teams With Agentic AI"
+2026-12-18T18:20:42+00:00,open,ARKO,3.34,4.37,0.0,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-18T18:20:42+00:00,open,ISRG,419.06,2.15,0.172,positive,"AI in Robot-Assisted Surgeries - Global Strategic Business Report 2026: Capitalize on 44.6% CAGR and $94.2B Revenue Opportunity by 2032 | Intuitive Surgical, Medtronic, CMR Surgical and Stryker Battle for Share"
+2026-12-18T18:20:42+00:00,open,TMUS,162.97,4.15,0.129,positive,Better High-Yield Dividend Stock: AT&T vs. Amdocs
+2026-12-18T18:20:42+00:00,open,UBER,59.65,1.23,0.051,positive,"Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership"
+2026-12-18T18:20:42+00:00,open,PLTR,203.45,4.44,-0.072,negative,Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?
+2026-12-18T18:20:42+00:00,open,AMR,139.0,5.3,-0.042,neutral,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-18T18:20:42+00:00,open,LAC,1.01,-2.4,0.16,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2026-12-18T18:20:42+00:00,open,MP,34.42,3.67,-0.03,neutral,Could MP Materials Actually Climb 96%? Or Is D.A. Davidson Totally Wrong?
+2026-12-18T18:20:42+00:00,open,UEC,5.61,1.74,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-18T18:20:42+00:00,open,OKLO,21.23,4.99,0.25,positive,Oklo (OKLO) Stock Fair Value Falls As Analysts Rework Growth And Execution Risk
+2026-12-18T18:20:42+00:00,open,UUUU,5.9,5.73,0.502,positive,Energy Fuels (TSX:EFR) Stock May Still Look Rich Following Germany Magnet Expansion
+2026-12-18T18:20:42+00:00,open,RTX,201.27,2.38,0.313,positive,RTX's Raytheon awards GM Defense contract for Tomahawk components
+2026-12-18T18:20:42+00:00,open,AMZN,265.94,2.51,0.153,positive,Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner
+2026-12-18T18:20:42+00:00,open,AMD,512.56,1.06,0.006,neutral,"Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks"
+2026-12-18T18:20:42+00:00,open,META,713.79,1.42,0.073,positive,Meta Stocks Rise as RBC Names It a Best Idea for 2027
+2026-12-18T18:20:42+00:00,open,AVGO,390.07,0.26,0.004,neutral,Is SK hynix Stock Worth Buying as AI Growth Meets Higher Spending?
+2026-12-18T18:20:42+00:00,open,MRVL,174.72,-1.11,0.136,positive,Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples
+2026-12-18T18:20:42+00:00,open,APLD,11.98,3.5,-0.02,neutral,"Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says"
