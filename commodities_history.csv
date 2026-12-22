@@ -664,3 +664,6 @@ timestamp,session,ticker,label,price,change_pct
 2026-12-21T21:49:25+00:00,open,GC=F,Gold,3633.3,-1.21
 2026-12-21T21:49:25+00:00,open,SI=F,Silver,42.17,-1.35
 2026-12-21T21:49:25+00:00,open,CL=F,Oil (WTI),81.84,0.73
+2026-12-22T01:59:20+00:00,close,GC=F,Gold,3632.1,-1.25
+2026-12-22T01:59:20+00:00,close,SI=F,Silver,42.31,-1.02
+2026-12-22T01:59:20+00:00,close,CL=F,Oil (WTI),81.32,0.09
