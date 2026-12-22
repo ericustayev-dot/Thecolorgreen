@@ -8357,3 +8357,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-22T01:59:20+00:00,close,AVGO,nan,nan,0.164,positive,"Oracle stock rises on AI trade optimism, US government data initiative"
 2026-12-22T01:59:20+00:00,close,MRVL,nan,nan,0.169,positive,Marvel Biosciences Corp. (TSXV:MRVL) Establishes Australian Subsidiary to Advance MB-204 Into Phase I Clinical Testing
 2026-12-22T01:59:20+00:00,close,APLD,nan,nan,-0.02,neutral,"Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says"
+2026-12-22T19:59:58+00:00,open,AAPL,341.55,-0.13,0.106,positive,MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run
+2026-12-22T19:59:58+00:00,open,TSLA,391.75,0.05,0.21,positive,3 EV Stocks for 2027 as Competition Puts Profit Growth to a Fresh Test
+2026-12-22T19:59:58+00:00,open,NVDA,135.14,-4.45,0.04,neutral,2026 laid bare the race between the US and China for AI dominance
+2026-12-22T19:59:58+00:00,open,URG,0.38,5.64,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2026-12-22T19:59:58+00:00,open,LEU,77.46,-2.97,0.01,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-22T19:59:58+00:00,open,CCJ,66.91,-0.7,0.051,positive,Trident Extends Gold Mineralization Well Below and Southwest of the Former Cameco Mine Workings at Contact Lake
+2026-12-22T19:59:58+00:00,open,LUNR,10.28,-8.17,-0.173,negative,"Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-22T19:59:58+00:00,open,OUST,29.57,-3.85,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-22T19:59:58+00:00,open,MBLY,4.68,-4.39,0.272,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2026-12-22T19:59:58+00:00,open,SYM,33.78,-1.86,0.213,positive,"Symbotic (SYM) Shares Jumped, What Is Behind The Fresh Attention?"
+2026-12-22T19:59:58+00:00,open,INTU,276.73,0.1,0.101,positive,Credit Karma launches free federal tax filing — here’s what you need to know
+2026-12-22T19:59:58+00:00,open,CBRS,127.75,-9.64,0.132,positive,Cerebras (CBRS) Gets a Massive Double-Digit Gain. This Development Bolstered Sentiment
+2026-12-22T19:59:58+00:00,open,SPCX,149.83,-1.28,0.091,positive,SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Starship
+2026-12-22T19:59:58+00:00,open,IONQ,32.91,-9.16,0.109,positive,IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower
+2026-12-22T19:59:58+00:00,open,SERV,2.13,-8.37,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-22T19:59:58+00:00,open,UMAC,12.0,-1.8,0.131,positive,Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory
+2026-12-22T19:59:58+00:00,open,SNOW,293.18,-1.26,0.264,positive,What Does Snowflake (SNOW) Gain From New Private Markets Data Workflows?
+2026-12-22T19:59:58+00:00,open,NOW,78.11,-0.61,-0.049,neutral,"Anthropic Is Working “to Replace as Many Third-Party Dependencies” as It Can, Says Its CEO. That’s Bad News for Salesforce and ServiceNow"
+2026-12-22T19:59:58+00:00,open,ARKO,3.3,1.26,0.0,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-22T19:59:58+00:00,open,ISRG,429.54,-0.08,0.308,positive,Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?
+2026-12-22T19:59:58+00:00,open,TMUS,168.42,-0.08,0.159,positive,Verizon makes rewards program more generous for customers
+2026-12-22T19:59:58+00:00,open,UBER,61.13,1.18,0.076,positive,Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst
+2026-12-22T19:59:58+00:00,open,PLTR,204.16,-1.39,0.125,positive,Surf Air Mobility Announces SurfOS Enterprise Agreement with Flexjet and its Portfolio of Companies Worth Up To $51 Million
+2026-12-22T19:59:58+00:00,open,AMR,149.32,4.91,-0.042,neutral,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-22T19:59:58+00:00,open,LAC,1.16,-2.1,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2026-12-22T19:59:58+00:00,open,MP,41.48,15.77,0.33,positive,Chip stocks slide as surprising winners emerge
+2026-12-22T19:59:58+00:00,open,UEC,5.55,-1.51,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-22T19:59:58+00:00,open,OKLO,20.33,-7.08,0.214,positive,Fervo Energy Is Up 38% in a Week. Is a Conditional $4.8 Billion DOE Loan Really That Good?
+2026-12-22T19:59:58+00:00,open,UUUU,6.07,4.3,0.518,positive,Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain
+2026-12-22T19:59:58+00:00,open,RTX,206.29,0.43,0.343,positive,Can Rising Demand for Assured Navigation Systems Boost RTX's Growth?
+2026-12-22T19:59:58+00:00,open,AMZN,271.99,0.88,0.272,positive,Amazon inks agreements to support new nuclear development at Pennsylvania facility
+2026-12-22T19:59:58+00:00,open,AMD,470.48,-6.82,-0.065,negative,"Nvidia’s Software Moat in Trouble? OpenAI Helped AMD Beat Blackwell on Cost, SemiAnalysis Finds"
+2026-12-22T19:59:58+00:00,open,META,732.4,1.37,-0.182,negative,Judge: Advocates Can Proceed With 'Scam Ads' Suit Against Meta
+2026-12-22T19:59:58+00:00,open,AVGO,387.71,-3.02,0.134,positive,"Global Custom AI ASIC and Inference Accelerator Market Outlook, 2030 | $139.3 Billion Opportunity Driven by 58.8% CAGR and Merchant Decode Chips in NVIDIA Racks"
+2026-12-22T19:59:58+00:00,open,MRVL,160.09,-8.47,0.045,neutral,Lumentum Stock Trades 13% Below What Marvell's Offer Is Worth
+2026-12-22T19:59:58+00:00,open,APLD,10.6,-6.86,0.001,neutral,"Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says"
