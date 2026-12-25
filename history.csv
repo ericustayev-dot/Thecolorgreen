@@ -8609,3 +8609,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-25T19:26:25+00:00,open,AVGO,398.38,-0.32,0.231,positive,"Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?"
 2026-12-25T19:26:25+00:00,open,MRVL,160.61,-2.41,0.126,positive,Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval
 2026-12-25T19:26:25+00:00,open,APLD,11.76,1.55,-0.01,neutral,Applied Digital’s $41 Billion in Contracted Revenue Challenges Jim Cramer’s Skepticism
+2026-12-25T23:46:14+00:00,close,AAPL,345.67,0.95,0.145,positive,"Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race"
+2026-12-25T23:46:14+00:00,close,TSLA,393.52,-0.13,0.0,neutral,"Tesla's new $29,990 car comes with an expensive catch"
+2026-12-25T23:46:14+00:00,close,NVDA,141.83,0.72,0.195,positive,Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order
+2026-12-25T23:46:14+00:00,close,URG,0.4,2.56,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2026-12-25T23:46:14+00:00,close,LEU,79.67,0.23,0.01,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-25T23:46:14+00:00,close,CCJ,67.65,-0.07,0.119,positive,Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-25T23:46:14+00:00,close,LUNR,10.08,-0.3,-0.031,neutral,"Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-25T23:46:14+00:00,close,OUST,28.91,0.42,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-25T23:46:14+00:00,close,MBLY,4.78,1.27,0.177,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2026-12-25T23:46:14+00:00,close,SYM,34.07,1.34,0.104,positive,Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?
+2026-12-25T23:46:14+00:00,close,INTU,284.41,1.94,0.101,positive,Credit Karma launches free federal tax filing — here’s what you need to know
+2026-12-25T23:46:14+00:00,close,CBRS,131.31,0.78,0.038,neutral,"Down Almost 70% From All-Time Highs, Is Cerebras Stock a Good Buy Right Now?"
+2026-12-25T23:46:14+00:00,close,SPCX,155.15,0.15,0.139,positive,Morgan Stanley drops strong verdict on SpaceX stock after milestone
+2026-12-25T23:46:14+00:00,close,IONQ,31.02,-0.61,0.259,positive,IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook
+2026-12-25T23:46:14+00:00,close,SERV,2.25,6.13,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-25T23:46:14+00:00,close,UMAC,12.21,4.99,0.036,neutral,"Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines"
+2026-12-25T23:46:14+00:00,close,SNOW,298.45,1.88,0.183,positive,Snowflake Inc. (SNOW) is Attracting Investor Attention: Here is What You Should Know
+2026-12-25T23:46:14+00:00,close,NOW,80.26,2.79,0.032,neutral,ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why
+2026-12-25T23:46:14+00:00,close,ARKO,3.34,-2.05,0.0,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-25T23:46:14+00:00,close,ISRG,438.28,0.52,0.343,positive,Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?
+2026-12-25T23:46:14+00:00,close,TMUS,172.89,2.01,0.308,positive,Verizon makes rewards program more generous for customers
+2026-12-25T23:46:14+00:00,close,UBER,61.67,0.74,0.1,positive,Amazon and Uber Get Legal Relief Over NYC Delivery Rules
+2026-12-25T23:46:14+00:00,close,PLTR,208.16,0.16,0.092,positive,PD or PLTR: Which Is the Better Value Stock Right Now?
+2026-12-25T23:46:14+00:00,close,AMR,151.32,-1.09,0.06,positive,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-25T23:46:14+00:00,close,LAC,1.23,3.36,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2026-12-25T23:46:14+00:00,close,MP,41.56,3.69,-0.026,neutral,Rare earth stocks sink as US-China trade truce extension eases worries of global supply
+2026-12-25T23:46:14+00:00,close,UEC,5.95,2.94,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-25T23:46:14+00:00,close,OKLO,20.72,1.17,0.323,positive,"NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?"
+2026-12-25T23:46:14+00:00,close,UUUU,6.75,3.05,0.518,positive,Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain
+2026-12-25T23:46:14+00:00,close,RTX,211.38,0.95,0.148,positive,Is RTX (RTX) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-25T23:46:14+00:00,close,AMZN,274.21,0.35,0.081,positive,Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic
+2026-12-25T23:46:14+00:00,close,AMD,481.1,-1.34,0.291,positive,Advanced Micro Devices (AMD) Positioned to Benefit from Expanding GPU Opportunities
+2026-12-25T23:46:14+00:00,close,META,736.89,0.91,-0.008,neutral,Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth
+2026-12-25T23:46:14+00:00,close,AVGO,398.38,-0.32,0.307,positive,"Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?"
+2026-12-25T23:46:14+00:00,close,MRVL,160.61,-2.41,0.126,positive,Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval
+2026-12-25T23:46:14+00:00,close,APLD,11.76,1.55,-0.01,neutral,Applied Digital’s $41 Billion in Contracted Revenue Challenges Jim Cramer’s Skepticism
