@@ -8753,3 +8753,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-29T20:56:56+00:00,open,AVGO,397.81,-1.56,0.228,positive,Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It?
 2026-12-29T20:56:56+00:00,open,MRVL,159.06,-1.76,0.234,positive,4 Semiconductor Stocks Poised for a Blockbuster 2027
 2026-12-29T20:56:56+00:00,open,APLD,11.69,-1.85,0.088,positive,APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?
+2026-12-30T01:14:45+00:00,close,AAPL,nan,nan,0.246,positive,World's most valuable companies: How does Europe compare with the US?
+2026-12-30T01:14:45+00:00,close,TSLA,nan,nan,0.185,positive,"Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time"
+2026-12-30T01:14:45+00:00,close,NVDA,nan,nan,0.367,positive,Google's Gemini breach: Can AI labs protect their most valuable asset?
+2026-12-30T01:14:45+00:00,close,URG,nan,nan,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2026-12-30T01:14:45+00:00,close,LEU,nan,nan,0.01,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-30T01:14:45+00:00,close,CCJ,nan,nan,0.185,positive,Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-30T01:14:45+00:00,close,LUNR,nan,nan,-0.099,negative,"Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-30T01:14:45+00:00,close,OUST,nan,nan,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-30T01:14:45+00:00,close,MBLY,nan,nan,0.096,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2026-12-30T01:14:45+00:00,close,SYM,nan,nan,0.104,positive,Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?
+2026-12-30T01:14:45+00:00,close,INTU,nan,nan,0.086,positive,Credit Karma launches free federal tax filing — here’s what you need to know
+2026-12-30T01:14:45+00:00,close,CBRS,nan,nan,-0.096,negative,Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech
+2026-12-30T01:14:45+00:00,close,SPCX,nan,nan,0.095,positive,"Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time"
+2026-12-30T01:14:45+00:00,close,IONQ,nan,nan,0.23,positive,IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover
+2026-12-30T01:14:45+00:00,close,SERV,nan,nan,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-30T01:14:45+00:00,close,UMAC,nan,nan,0.036,neutral,"Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines"
+2026-12-30T01:14:45+00:00,close,SNOW,nan,nan,0.374,positive,Snowflake (SNOW) Gained from Accelerated Product Revenue Growth
+2026-12-30T01:14:45+00:00,close,NOW,nan,nan,-0.011,neutral,"ServiceNow (NOW) Lands EY Rollout, Is The Discount To Fair Value Too Wide?"
+2026-12-30T01:14:45+00:00,close,ARKO,nan,nan,0.045,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-30T01:14:45+00:00,close,ISRG,nan,nan,0.339,positive,Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?
+2026-12-30T01:14:45+00:00,close,TMUS,nan,nan,0.169,positive,Can TMUS' Advanced Automotive Connectivity Solutions Drive Growth?
+2026-12-30T01:14:45+00:00,close,UBER,nan,nan,-0.026,neutral,"Owning a Cybercab Nets Out to About “$8 a Ride,” per Jason Calacanis. That’s a Problem for Uber"
+2026-12-30T01:14:45+00:00,close,PLTR,nan,nan,-0.177,negative,"Investor names Palantir his top AI stock, but issues a warning"
+2026-12-30T01:14:45+00:00,close,AMR,nan,nan,0.06,positive,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-30T01:14:45+00:00,close,LAC,nan,nan,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2026-12-30T01:14:45+00:00,close,MP,nan,nan,-0.134,negative,Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.
+2026-12-30T01:14:45+00:00,close,UEC,nan,nan,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-30T01:14:45+00:00,close,OKLO,nan,nan,0.259,positive,"NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?"
+2026-12-30T01:14:45+00:00,close,UUUU,nan,nan,0.379,positive,Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?
+2026-12-30T01:14:45+00:00,close,RTX,nan,nan,0.343,positive,RTX (RTX) Stock Looks Fully Valued After Fresh Defense Contract Wins
+2026-12-30T01:14:45+00:00,close,AMZN,nan,nan,0.068,positive,Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast
+2026-12-30T01:14:45+00:00,close,AMD,nan,nan,0.183,positive,Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?
+2026-12-30T01:14:45+00:00,close,META,nan,nan,0.011,neutral,"Opinion: The AI Trade “Looks Awfully Bubbly,” per Former CEA Chair Jared Bernstein. Meta’s Lenders Are Already Nervous"
+2026-12-30T01:14:45+00:00,close,AVGO,nan,nan,0.15,positive,3 Reasons Why Growth Investors Shouldn't Overlook Broadcom Inc. (AVGO)
+2026-12-30T01:14:45+00:00,close,MRVL,nan,nan,0.234,positive,4 Semiconductor Stocks Poised for a Blockbuster 2027
+2026-12-30T01:14:45+00:00,close,APLD,nan,nan,0.088,positive,APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?
