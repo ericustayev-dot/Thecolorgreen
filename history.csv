@@ -8789,3 +8789,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2026-12-30T01:14:45+00:00,close,AVGO,nan,nan,0.15,positive,3 Reasons Why Growth Investors Shouldn't Overlook Broadcom Inc. (AVGO)
 2026-12-30T01:14:45+00:00,close,MRVL,nan,nan,0.234,positive,4 Semiconductor Stocks Poised for a Blockbuster 2027
 2026-12-30T01:14:45+00:00,close,APLD,nan,nan,0.088,positive,APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?
+2026-12-30T20:24:55+00:00,open,AAPL,339.14,-1.24,-0.052,negative,"Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
+2026-12-30T20:24:55+00:00,open,TSLA,386.01,0.46,-0.03,neutral,Elon Musk’s Tesla has a problem customers may not see coming
+2026-12-30T20:24:55+00:00,open,NVDA,136.28,-2.73,0.097,positive,Nvidia’s AI dominance will be tested as Jensen Huang battles mounting political troubles
+2026-12-30T20:24:55+00:00,open,URG,0.34,-4.97,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2026-12-30T20:24:55+00:00,open,LEU,76.18,-2.51,-0.044,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2026-12-30T20:24:55+00:00,open,CCJ,65.58,-1.07,0.145,positive,Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?
+2026-12-30T20:24:55+00:00,open,LUNR,9.06,-2.74,0.005,neutral,Intuitive Machines (LUNR) Following Space Sector Rally Is The Stock Already Fully Valued
+2026-12-30T20:24:55+00:00,open,OUST,27.13,-3.62,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2026-12-30T20:24:55+00:00,open,MBLY,4.53,-4.92,0.096,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2026-12-30T20:24:55+00:00,open,SYM,31.83,-2.68,0.104,positive,Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?
+2026-12-30T20:24:55+00:00,open,INTU,275.94,-0.69,0.195,positive,Credit Karma launches free federal tax filing — here’s what you need to know
+2026-12-30T20:24:55+00:00,open,CBRS,114.18,-4.02,-0.096,negative,Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech
+2026-12-30T20:24:55+00:00,open,SPCX,150.16,-2.81,0.124,positive,Why Elon Musk's fanbase may be the key to winning the AI race
+2026-12-30T20:24:55+00:00,open,IONQ,34.26,6.91,0.152,positive,IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover
+2026-12-30T20:24:55+00:00,open,SERV,2.16,-5.59,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2026-12-30T20:24:55+00:00,open,UMAC,11.41,-3.67,0.036,neutral,"Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines"
+2026-12-30T20:24:55+00:00,open,SNOW,306.43,0.93,0.285,positive,Snowflake (SNOW) Gained from Accelerated Product Revenue Growth
+2026-12-30T20:24:55+00:00,open,NOW,80.91,0.82,0.202,positive,"ServiceNow (NOW) Lands EY Rollout, Is The Discount To Fair Value Too Wide?"
+2026-12-30T20:24:55+00:00,open,ARKO,3.38,-2.17,0.045,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2026-12-30T20:24:55+00:00,open,ISRG,428.61,-0.9,0.339,positive,Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?
+2026-12-30T20:24:55+00:00,open,TMUS,168.23,-1.96,0.169,positive,Can TMUS' Advanced Automotive Connectivity Solutions Drive Growth?
+2026-12-30T20:24:55+00:00,open,UBER,58.22,-1.09,-0.345,negative,"Uber, Lyft Suffer Worst Years Since 2022 as Rideshare Tides Turn"
+2026-12-30T20:24:55+00:00,open,PLTR,211.32,1.34,0.028,neutral,"Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?"
+2026-12-30T20:24:55+00:00,open,AMR,145.65,-3.81,0.06,positive,Alpha Confirms Fatality at Lynn Branch Mine
+2026-12-30T20:24:55+00:00,open,LAC,1.15,0.88,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2026-12-30T20:24:55+00:00,open,MP,42.17,-1.4,-0.134,negative,Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.
+2026-12-30T20:24:55+00:00,open,UEC,5.53,-4.25,0.224,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2026-12-30T20:24:55+00:00,open,OKLO,19.17,-5.24,0.357,positive,Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand
+2026-12-30T20:24:55+00:00,open,UUUU,6.62,-1.05,0.26,positive,Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?
+2026-12-30T20:24:55+00:00,open,RTX,207.99,-0.46,0.389,positive,RTX (RTX) Stock Looks Fully Valued After Fresh Defense Contract Wins
+2026-12-30T20:24:55+00:00,open,AMZN,271.44,-0.93,0.22,positive,"Anthropic’s Business Uptake Was “Vastly Outpacing” OpenAI’s, per Scott Galloway. That’s Great News for Amazon and Alphabet"
+2026-12-30T20:24:55+00:00,open,AMD,473.4,-0.74,-0.014,neutral,"Opinion: With Nvidia, “You Already Know a Guide Down Is Coming,” per Dan Niles. Is the Dip a Trap?"
+2026-12-30T20:24:55+00:00,open,META,702.76,-2.67,0.029,neutral,European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI
+2026-12-30T20:24:55+00:00,open,AVGO,393.53,-1.12,0.088,positive,"Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?"
+2026-12-30T20:24:55+00:00,open,MRVL,157.82,-1.13,0.256,positive,Optical Module Makers Reportedly Raise 1.6T Prices 25% to 30% on a DSP Shortage. That’s Great News for Marvell
+2026-12-30T20:24:55+00:00,open,APLD,10.97,-6.2,0.299,positive,APLD Expands Power Access: Can It Gain a Lasting Competitive Edge?
