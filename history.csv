@@ -8933,3 +8933,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2027-01-01T01:15:53+00:00,close,AVGO,nan,nan,-0.034,neutral,OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem
 2027-01-01T01:15:53+00:00,close,MRVL,nan,nan,0.034,neutral,A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share
 2027-01-01T01:15:53+00:00,close,APLD,nan,nan,0.282,positive,Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
+2027-01-01T20:59:25+00:00,open,AAPL,337.33,-0.78,0.162,positive,"“20% of the World” Will Access AI Through an Apple Device, per Dan Ives. That’s Great News for Apple’s Services"
+2027-01-01T20:59:25+00:00,open,TSLA,389.99,0.63,0.002,neutral,"Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?"
+2027-01-01T20:59:25+00:00,open,NVDA,134.85,-1.33,0.089,positive,"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
+2027-01-01T20:59:25+00:00,open,URG,0.35,2.94,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2027-01-01T20:59:25+00:00,open,LEU,75.8,-1.17,-0.044,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2027-01-01T20:59:25+00:00,open,CCJ,65.91,0.66,0.145,positive,Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?
+2027-01-01T20:59:25+00:00,open,LUNR,8.94,-2.51,-0.185,negative,Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?
+2027-01-01T20:59:25+00:00,open,OUST,26.85,-2.58,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2027-01-01T20:59:25+00:00,open,MBLY,4.59,0.22,0.096,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2027-01-01T20:59:25+00:00,open,SYM,30.72,-4.39,0.059,positive,Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?
+2027-01-01T20:59:25+00:00,open,INTU,274.99,-0.26,0.148,positive,Intuit Boosts Buybacks to $1.5B: Will Returns Improve?
+2027-01-01T20:59:25+00:00,open,CBRS,111.16,-2.64,-0.211,negative,Cerebras Systems (CBRS) Stock Looks Fully Priced Despite Sales Growth Hopes
+2027-01-01T20:59:25+00:00,open,SPCX,152.34,0.89,0.458,positive,"Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia"
+2027-01-01T20:59:25+00:00,open,IONQ,32.49,-4.22,0.064,positive,Is IonQ (IONQ) a Buy as Wall Street Analysts Look Optimistic?
+2027-01-01T20:59:25+00:00,open,SERV,2.1,-3.23,0.068,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2027-01-01T20:59:25+00:00,open,UMAC,11.26,-2.43,0.036,neutral,"Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines"
+2027-01-01T20:59:25+00:00,open,SNOW,312.8,1.93,0.242,positive,Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary
+2027-01-01T20:59:25+00:00,open,NOW,81.63,0.75,0.187,positive,3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff
+2027-01-01T20:59:25+00:00,open,ARKO,3.33,-2.06,0.045,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2027-01-01T20:59:25+00:00,open,ISRG,430.44,0.16,0.224,positive,Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity
+2027-01-01T20:59:25+00:00,open,TMUS,168.82,0.44,-0.059,negative,"A $600,000 Portfolio in Nike, Atlantic Union Bankshares and Amdocs Pays $29,853 a Year in Dividends. Here’s What Happens if One Cuts"
+2027-01-01T20:59:25+00:00,open,UBER,58.37,0.17,0.251,positive,"Autonomous vehicles could help ease the delivery driver shortage, Neolix exec says"
+2027-01-01T20:59:25+00:00,open,PLTR,210.54,-1.12,0.086,positive,Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?
+2027-01-01T20:59:25+00:00,open,AMR,146.89,0.02,0.06,positive,Alpha Confirms Fatality at Lynn Branch Mine
+2027-01-01T20:59:25+00:00,open,LAC,1.21,5.22,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2027-01-01T20:59:25+00:00,open,MP,42.14,0.21,0.191,positive,"Up Nearly 15% in the Past Month, Here’s How You Should Play the Renewed MP Materials Stock Rally"
+2027-01-01T20:59:25+00:00,open,UEC,5.55,1.28,0.329,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2027-01-01T20:59:25+00:00,open,OKLO,19.24,-1.08,0.357,positive,Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand
+2027-01-01T20:59:25+00:00,open,UUUU,6.56,-1.2,0.26,positive,Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?
+2027-01-01T20:59:25+00:00,open,RTX,207.66,-0.78,0.406,positive,RTX (RTX) Stock Looks Fully Valued After Fresh Defense Contract Wins
+2027-01-01T20:59:25+00:00,open,AMZN,270.02,-0.67,0.158,positive,AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets
+2027-01-01T20:59:25+00:00,open,AMD,466.37,-1.41,-0.034,neutral,OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem
+2027-01-01T20:59:25+00:00,open,META,703.13,-0.29,-0.153,negative,What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
+2027-01-01T20:59:25+00:00,open,AVGO,386.85,-1.74,0.317,positive,"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
+2027-01-01T20:59:25+00:00,open,MRVL,155.54,-1.53,-0.026,neutral,"Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years"
+2027-01-01T20:59:25+00:00,open,APLD,10.71,-2.1,0.205,positive,Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
