@@ -8969,3 +8969,39 @@ timestamp,session,ticker,price,change_pct,sentiment_score,sentiment_label,cataly
 2027-01-01T20:59:25+00:00,open,AVGO,386.85,-1.74,0.317,positive,"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
 2027-01-01T20:59:25+00:00,open,MRVL,155.54,-1.53,-0.026,neutral,"Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years"
 2027-01-01T20:59:25+00:00,open,APLD,10.71,-2.1,0.205,positive,Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
+2027-01-02T01:07:01+00:00,close,AAPL,337.33,-0.78,0.135,positive,"“20% of the World” Will Access AI Through an Apple Device, per Dan Ives. That’s Great News for Apple’s Services"
+2027-01-02T01:07:01+00:00,close,TSLA,389.99,0.63,0.002,neutral,"Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?"
+2027-01-02T01:07:01+00:00,close,NVDA,134.85,-1.33,-0.03,neutral,"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
+2027-01-02T01:07:01+00:00,close,URG,0.35,2.94,0.046,neutral,Ur-Energy Begins Fieldwork for a Range of Baseline Studies for its Lost Solider Project
+2027-01-02T01:07:01+00:00,close,LEU,75.8,-1.17,0.006,neutral,"Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?"
+2027-01-02T01:07:01+00:00,close,CCJ,65.91,0.66,0.145,positive,Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?
+2027-01-02T01:07:01+00:00,close,LUNR,8.94,-2.51,-0.185,negative,Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?
+2027-01-02T01:07:01+00:00,close,OUST,26.85,-2.58,0.272,positive,University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity
+2027-01-02T01:07:01+00:00,close,MBLY,4.59,0.22,0.096,positive,Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?
+2027-01-02T01:07:01+00:00,close,SYM,30.72,-4.39,0.059,positive,Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?
+2027-01-02T01:07:01+00:00,close,INTU,274.99,-0.26,0.148,positive,Intuit Boosts Buybacks to $1.5B: Will Returns Improve?
+2027-01-02T01:07:01+00:00,close,CBRS,111.16,-2.64,-0.211,negative,Cerebras Systems (CBRS) Stock Looks Fully Priced Despite Sales Growth Hopes
+2027-01-02T01:07:01+00:00,close,SPCX,152.34,0.89,0.458,positive,"Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia"
+2027-01-02T01:07:01+00:00,close,IONQ,32.49,-4.22,0.064,positive,Is IonQ (IONQ) a Buy as Wall Street Analysts Look Optimistic?
+2027-01-02T01:07:01+00:00,close,SERV,2.1,-3.23,0.073,positive,How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership
+2027-01-02T01:07:01+00:00,close,UMAC,11.26,-2.43,0.131,positive,Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory
+2027-01-02T01:07:01+00:00,close,SNOW,312.8,1.93,0.242,positive,Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary
+2027-01-02T01:07:01+00:00,close,NOW,81.63,0.75,0.187,positive,3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff
+2027-01-02T01:07:01+00:00,close,ARKO,3.33,-2.06,0.045,neutral,ARKO Corp (ARKO) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and 12th Straight ...
+2027-01-02T01:07:01+00:00,close,ISRG,430.44,0.16,0.224,positive,Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity
+2027-01-02T01:07:01+00:00,close,TMUS,168.82,0.44,-0.059,negative,"A $600,000 Portfolio in Nike, Atlantic Union Bankshares and Amdocs Pays $29,853 a Year in Dividends. Here’s What Happens if One Cuts"
+2027-01-02T01:07:01+00:00,close,UBER,58.37,0.17,0.251,positive,"Autonomous vehicles could help ease the delivery driver shortage, Neolix exec says"
+2027-01-02T01:07:01+00:00,close,PLTR,210.54,-1.12,0.086,positive,Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?
+2027-01-02T01:07:01+00:00,close,AMR,146.89,0.02,0.194,positive,Alpha Metallurgical Resources (AMR) Stock Fair Value Falls After Cautious 2027 Analyst Revisions
+2027-01-02T01:07:01+00:00,close,LAC,1.21,5.22,0.245,positive,LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027?
+2027-01-02T01:07:01+00:00,close,MP,42.14,0.21,0.191,positive,"Up Nearly 15% in the Past Month, Here’s How You Should Play the Renewed MP Materials Stock Rally"
+2027-01-02T01:07:01+00:00,close,UEC,5.55,1.28,0.329,positive,"Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ..."
+2027-01-02T01:07:01+00:00,close,OKLO,19.24,-1.08,0.357,positive,Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand
+2027-01-02T01:07:01+00:00,close,UUUU,6.56,-1.2,0.26,positive,Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?
+2027-01-02T01:07:01+00:00,close,RTX,207.66,-0.78,0.406,positive,RTX (RTX) Stock Looks Fully Valued After Fresh Defense Contract Wins
+2027-01-02T01:07:01+00:00,close,AMZN,270.02,-0.67,0.158,positive,AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets
+2027-01-02T01:07:01+00:00,close,AMD,466.37,-1.41,-0.034,neutral,OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem
+2027-01-02T01:07:01+00:00,close,META,703.13,-0.29,0.019,neutral,What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
+2027-01-02T01:07:01+00:00,close,AVGO,386.85,-1.74,0.317,positive,"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There"
+2027-01-02T01:07:01+00:00,close,MRVL,155.54,-1.53,-0.026,neutral,"Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years"
+2027-01-02T01:07:01+00:00,close,APLD,10.71,-2.1,0.205,positive,Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
